@@ -1,0 +1,409 @@
+{
+  "mode": "split-openai-compatible",
+  "base_urls": [
+    "http://127.0.0.1:8011",
+    "http://127.0.0.1:8012"
+  ],
+  "model": "qwen3b",
+  "requests": 64,
+  "concurrency": 32,
+  "max_tokens": 128,
+  "completed": 64,
+  "wall_s": 41.512,
+  "completion_tokens": 8192,
+  "throughput_tok_s": 197.34,
+  "latency_ms_avg": 18203.6,
+  "latency_ms_p50": 18836.2,
+  "latency_ms_p95": 24737.3,
+  "latency_ms_p99": 24742.1,
+  "per_url_requests": {
+    "http://127.0.0.1:8011": 32,
+    "http://127.0.0.1:8012": 32
+  },
+  "rows": [
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 12490.18670800001,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 13251.486113000055,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 21671.133198999996,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 13253.459628999963,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 12488.243090999958,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 13250.048740000011,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 12485.77208200004,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 13249.41756000021,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 12482.77998499998,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 13242.974574999835,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 12482.82670499998,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 24744.28849699984,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 21660.71454600001,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 24740.832184999817,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 21664.747852000117,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 24740.78901600001,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 21662.559924000107,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 24738.13598999982,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 12472.957319999978,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 13236.89659699994,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 12476.425577999862,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 13234.70235600007,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 12472.694404000094,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 13234.485403000008,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 21657.3428050001,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 24732.774574000134,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 21653.904553000073,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 24726.929703999987,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 21648.80517500001,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 24727.585597000143,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 21643.275182000027,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 24722.799960999964,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 18940.450505999936,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 19496.845315999963,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 18939.125671000056,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 19496.49221899995,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 18937.41681400002,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 19495.140385000013,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 18937.157328000012,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 19493.215903999953,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 18178.49820099991,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 18735.280717000023,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 18177.734125999905,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 18733.073707999894,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 18174.99778399997,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 18733.037244999876,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 18175.712224000108,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 18732.11980899987,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 19086.68026500004,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 19823.143623000076,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 19087.839970999994,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 19821.61639900005,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 19087.17673299998,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 19822.44688000014,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 19088.1055750001,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 19822.917510000025,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 16017.379756000082,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 16753.83333400009,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 16014.53793199994,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 16750.492946999882,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 16019.009430000096,
+      "completion_tokens": 128,
+      "prompt_tokens": 9
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 16748.0599590001,
+      "completion_tokens": 128,
+      "prompt_tokens": 7
+    },
+    {
+      "url": "http://127.0.0.1:8011",
+      "latency_ms": 16016.188579000072,
+      "completion_tokens": 128,
+      "prompt_tokens": 10
+    },
+    {
+      "url": "http://127.0.0.1:8012",
+      "latency_ms": 16751.249841000117,
+      "completion_tokens": 128,
+      "prompt_tokens": 8
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{"id":"qa-01","category":"问答","text":"用三点解释 KV 缓存如何减少 Transformer 自回归推理的重复计算，每点一句话。"}
+{"id":"qa-02","category":"问答","text":"解释共享内存 iGPU 与独立显卡在模型推理时的数据传输差异，给出一个实际影响。"}
+{"id":"qa-03","category":"问答","text":"解释平均值、中位数和 P95 的区别，并说明为什么评测接口应同时报告 P50 和 P95。"}
+{"id":"qa-04","category":"问答","text":"用一个两部门的简单数字例子解释辛普森悖论，写出分组和合并后的比例。"}
+{"id":"qa-05","category":"问答","text":"Explain why two probability distributions can have different top-ranked tokens despite sharing most of their probability mass."}
+{"id":"qa-06","category":"问答","text":"举例区分相关关系、因果关系和混杂变量，例子要来自网络服务的性能测量。"}
+{"id":"qa-07","category":"问答","text":"什么是内存带宽瓶颈？说明为什么同一个模型的预填充与逐 token 解码可能受不同瓶颈限制。"}
+{"id":"qa-08","category":"问答","text":"Compare greedy decoding and temperature-based sampling in language models. Include one concrete use case for each."}
+{"id":"qa-09","category":"问答","text":"列出对照实验中应固定的四个变量，并解释预热、重复测量、随机顺序分别解决什么问题。"}
+{"id":"qa-10","category":"问答","text":"用通俗中文解释为什么把所有计算任务都转交给 GPU 可能让小任务反而更慢。"}
+{"id":"sum-01","category":"摘要","text":"将以下实验记录改写为两句话，保留配置和局限。实验记录：目标模型用 BF16 放在共享内存 GPU 上，测试对单条请求，最大生成 64 个 token。每条提示词计时三次并记录中位数。测试期间没有改变注意力实现，但没有控制机箱温度。此结果仅覆盖单并发。"}
+{"id":"sum-02","category":"摘要","text":"以下变更日志按三点总结。接口新增按天聚合模式，旧版查询参数继续有效。导出 CSV 保留原列顺序，额外追加区域列。一个导出文件超过 200 MB 时，系统拆分为多个片段。灰度仅面向内测账号。"}
+{"id":"sum-03","category":"摘要","text":"把下面这段观察压缩为一句话。实验一在冷启动后首次运行耗时更长；重复三次后耗时趋于稳定。实验二先预热，再开始计时；实验二的首条记录更接近后续中位数。"}
+{"id":"sum-04","category":"摘要","text":"摘出任务、负责人和期限，使用 JSON。纪要：周议题包括更新 GPU 驱动、收集公开提示词、整理图表。小许负责更新 GPU 驱动，周四完成。小宋负责收集公开提示词，周五完成。小罗负责整理图表，下周一完成。"}
+{"id":"sum-05","category":"摘要","text":"Summarize in two sentences: The baseline counted only CUDA kernel time. The revised benchmark synchronized the device before and after inference and counted preprocessing separately. Short inputs saw a larger relative change than long inputs. The revised numbers cannot be compared directly with older kernel-only reports."}
+{"id":"sum-06","category":"摘要","text":"用要点保留异常的发生和定位过程。记录：08:15 监控显示 CPU 正常、GPU 显存报警。08:20 排查发现旧进程未释放显存。08:25 退出旧进程后可用显存回升。08:32 重复运行任务没有触发报警。"}
+{"id":"sum-07","category":"摘要","text":"简述以下校园活动安排，必须保留时间地点。研讨会 13:30 在 A302 签到，14:00 同一教室开始报告。15:30 转到机房 B204 上机，结束后回 A302 讨论。校外同学使用视频会议链接加入讨论。"}
+{"id":"sum-08","category":"摘要","text":"将下面的三行格式统一为“设备；温度；风扇”。设备甲 / 温度 61 ℃ / 风扇 1000 rpm。设备乙 / 温度 63 ℃ / 风扇 1200 rpm。设备丙 / 温度 60 ℃ / 风扇 1000 rpm。只输出统一格式的三行。"}
+{"id":"sum-09","category":"摘要","text":"Write a concise changelog entry. Version 2 limits the first request to 4096 context tokens, adds a field for peak memory in the JSON export, and preserves the order of request identifiers from the input file. Upgrading requires refreshing the local model cache."}
+{"id":"sum-10","category":"摘要","text":"从下列段落提取所有限制条件。记录暂时只支持英文与中文，最多可导入一千条，同一批数据中不能有重复 ID。空文本会被拒绝，行尾空格不影响导入。失败记录保留，但不计入平均值。"}
+{"id":"code-01","category":"代码补全","text":"根据已有两行补出第三行，沿用格式，仅输出补全行。\nregister_metric('prefill_ms', 'float', 'ms')\nregister_metric('decode_ms', 'float', 'ms')\n# 补充 wall_ms"}
+{"id":"code-02","category":"代码补全","text":"继续如下 Python 字典代码，添加标题、语言和许可证三个同样格式的字段。\noptions = {\n    'author': metadata.get('author', ''),\n    'version': metadata.get('version', ''),\n"}
+{"id":"code-03","category":"代码补全","text":"请补完只用 Python 标准库的函数，保留空输入的行为。\ndef sliding_windows(values, size):\n    if size <= 0:\n        raise ValueError('size must be positive')\n"}
+{"id":"code-04","category":"代码补全","text":"用与首两列一致的 SQL 格式把下列查询补全为按 user_id 分组并统计失败次数。\nSELECT user_id,\n       COUNT(*) AS n_total,\n"}
+{"id":"code-05","category":"代码补全","text":"Complete the third pytest assertion using exactly the same style.\nassert parse_size('1M') == 1_048_576\nassert parse_size('2M') == 2_097_152\n# Next: '4M'\n"}
+{"id":"code-06","category":"代码补全","text":"补完字节级文件摘要函数，要求分块读取。\nimport hashlib\n\ndef sha256_file(path):\n    digest = hashlib.sha256()\n    with open(path, 'rb') as stream:\n"}
+{"id":"code-07","category":"代码补全","text":"继续以下 JSON 示例，添加两个字段 object_count 和 region，保持缩进、键名样式和元数据结构。\n{\n  \"schema_version\": 1,\n  \"metadata\": {\n    \"host\": \"node-1\",\n"}
+{"id":"code-08","category":"代码补全","text":"Follow the established pattern and add the PUT and DELETE handlers.\nrouter.add('GET', '/items', get_items)\nrouter.add('POST', '/items', create_item)\n"}
+{"id":"code-09","category":"代码补全","text":"完成 Python 函数，输入按时间升序排列，返回第一个大于 cutoff 的索引，不存在返回 -1。\nfrom bisect import bisect_right\n\ndef first_after(ordered, cutoff):\n"}
+{"id":"code-10","category":"代码补全","text":"按相同风格再补三行配置，分别设置 attention、device、dtype。只输出补充行。\nconfig.set('experiment', 'repeats', 3)\nconfig.set('experiment', 'warmup', 1)\nconfig.set('experiment', 'context', 4096)\n"}
